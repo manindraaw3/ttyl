@@ -8,11 +8,18 @@ A modern job application tracking platform that helps you organize, monitor, and
 
 ---
 
+
+<img width="1920" height="960" alt="image" src="https://github.com/user-attachments/assets/ca13bd31-cfaa-4483-b3e5-2c4b12466cf7" />
+
+
 ## ✨ Features
 
 - 📋 **Kanban Board**
   - Organize applications across different hiring stages.
-  - Drag and drop cards to update application status.
+
+
+<img width="712" height="709" alt="image" src="https://github.com/user-attachments/assets/bc5e9db3-6d30-4e05-abee-5c81f14e4773" />
+
 
 - 💼 **Comprehensive Job Tracking**
   - Company and position
@@ -21,6 +28,9 @@ A modern job application tracking platform that helps you organize, monitor, and
   - Application date
   - Notes and tags
   - Job description
+
+<img width="1532" height="878" alt="image" src="https://github.com/user-attachments/assets/7ac9a478-2bb2-43d9-ae18-d74b4d204658" />
+
 
 - 🔐 **Secure Authentication**
   - Email/password authentication with Better Auth
